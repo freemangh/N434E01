@@ -1,0 +1,11 @@
+MODBUS RTU Hex Command to read AHT20 Data from Unit 1
+
+Command:
+01 04 00 00 00 02 71 CB
+
+Breakdown:
+01      : Device ID (Unit 1)
+04      : Function Code (Read Input Registers)
+00 00   : Start Address (Register 0 - Temperature)
+00 02   : Quantity (Read 2 registers - Temperature & Humidity)
+71 CB   : CRC16 Checksum (Low Byte, High Byte)
